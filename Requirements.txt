@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-google-genai
+python-dotenv
+#pip install -r requirements.txt
